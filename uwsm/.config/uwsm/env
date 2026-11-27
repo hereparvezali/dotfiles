@@ -1,2 +1,0 @@
-QT_QPA_PLATFORM=wayland
-XDG_MENU_PREFIX,arch-

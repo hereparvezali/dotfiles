@@ -19,7 +19,7 @@ hl.monitor({
   output   = "eDP-1",
   mode     = "preferred",
   position = "auto",
-  scale    = "1.00",
+  scale    = 1.00,
 })
 hl.monitor({
   output = "HDMI-A-1",
@@ -50,8 +50,10 @@ hl.monitor({
 -- Or execute your favorite apps at launch like this:
 --
 hl.on("hyprland.start", function()
-  hl.exec_cmd("/usr/lib/hyprpolkitagent/hyprpolkitagent")
-  hl.exec_cmd("/usr/libexec/hyprpolkitagent")
+  -- hl.exec_cmd("clipsynk")
+  -- hl.exec_cmd("/usr/lib/hyprpolkitagent/hyprpolkitagent")
+  -- hl.exec_cmd("/usr/libexec/hyprpolkitagent")
+  hl.exec_cmd("/usr/lib/polkit-kde-authentication-agent-1")
   -- hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
   -- hl.exec_cmd("gnome-keyring-daemon --start --components=pkcs11,secrets,ssh")
   hl.exec_cmd("/usr/lib/pam_kwallet_init")
@@ -62,7 +64,7 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("wl-paste --type text --watch cliphist store")
   hl.exec_cmd("wl-paste --type image --watch cliphist store")
   hl.exec_cmd("foot --server")
-  hl.exec_cmd("awww-daemon")
+  -- hl.exec_cmd("awww-daemon")
 end)
 
 -------------------------------
@@ -74,6 +76,7 @@ end)
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
+-- hl.env("QT_QPA_PLATFORM", "wayland")
 -- hl.env("QT_STYLE_OVERRIDE", "kvantum")
 
 
@@ -114,7 +117,7 @@ hl.config({
     },
 
     -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
-    resize_on_border = true,
+    -- resize_on_border = true,
 
     -- Please see https://wiki.hypr.land/Configuring/Advanced-and-Cool/Tearing/ before you turn this on
     allow_tearing    = false,
@@ -196,6 +199,24 @@ hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "
 --     border_size = 0,
 --     rounding    = 0,
 -- })
+hl.window_rule({
+  name = "speedcrunch_floating",
+  match = {
+    class = ".*speedcrunch.*",
+  },
+  float = true,
+  size = {400, 800},
+  center = true,
+})
+
+hl.window_rule({
+  name = "test",
+  match = {
+    title = "test",
+  },
+  float = true,
+  no_initial_focus=true,
+})
 
 -- See https://wiki.hypr.land/Configuring/Layouts/Dwindle-Layout/ for more
 hl.config({
@@ -289,6 +310,8 @@ hl.bind("ALT + SPACE", hl.dsp.exec_cmd(drun))
 hl.bind(main_mod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind("ALT + E", hl.dsp.exec_cmd(filebrowser))
 hl.bind(main_mod .. " + F", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(main_mod .. " + SHIFT + F", hl.dsp.window.fullscreen({action = "toggle"}))
+-- hl.bind("F11", hl.dsp.window.fullscreen({action = "toggle"}))
 hl.bind(main_mod .. " + R", hl.dsp.exec_cmd(run))
 hl.bind(main_mod .. " + P", hl.dsp.window.pseudo())
 hl.bind(main_mod .. " + J", hl.dsp.layout("togglesplit"))
@@ -300,7 +323,7 @@ hl.bind(main_mod .. " + DELETE", hl.dsp.exec_cmd("wlogout"))
 
 hl.bind(main_mod .. " + V", hl.dsp.exec_cmd("bash -c 's=$(cliphist list | rofi -dmenu -i -p \"Cliphist\") && [ -n \"$s\" ] && echo \"$s\" | cliphist decode | wl-copy'"))
 hl.bind(main_mod .. " + B", hl.dsp.exec_cmd("google-chrome-stable"))
-hl.bind(main_mod .. " + ESCAPE", hl.dsp.exec_cmd("missioncenter"))
+hl.bind(main_mod .. " + ESCAPE", hl.dsp.exec_cmd("resources"))
 
 hl.bind("Print", hl.dsp.exec_cmd("hyprshot -z -m region -r - | swappy -f - -o ~/Pictures/Screenshots/"))
 
@@ -353,11 +376,11 @@ hl.bind("XF86AudioMicMute",
   { locked = true, repeating = true })
 hl.bind("XF86MonBrightnessUp",
   hl.dsp.exec_cmd(
-    "brightnessctl set 5%+ && BRI=$(brightnessctl -m | cut -d, -f4 | tr -d '%') && notify-send -a brightness -h int:value:$BRI -r 91190 'Brightness' \"${BRI}%\" -u low"),
+    "brightnessctl set -e2 -n0 5%+ && BRI=$(brightnessctl -m | cut -d, -f4 | tr -d '%') && notify-send -a brightness -h int:value:$BRI -r 91190 'Brightness' \"${BRI}%\" -u low"),
   { locked = true, repeating = true })
 hl.bind("XF86MonBrightnessDown",
   hl.dsp.exec_cmd(
-    "brightnessctl set 5%- && BRI=$(brightnessctl -m | cut -d, -f4 | tr -d '%') && notify-send -a brightness -h int:value:$BRI -r 91190 'Brightness' \"${BRI}%\" -u low"),
+    "brightnessctl set -e2 -n0 5%- && BRI=$(brightnessctl -m | cut -d, -f4 | tr -d '%') && notify-send -a brightness -h int:value:$BRI -r 91190 'Brightness' \"${BRI}%\" -u low"),
   { locked = true, repeating = true })
 
 -- Requires playerctl

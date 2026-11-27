@@ -27,7 +27,9 @@ PROMPT='%F{#aaaaaa}%~%f %F{#dddddd}${vcs_info_msg_0_}%f%F{green}%B>%b%f '
 
 
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
-# zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
+export LS_COLORS="di=32:ln=35:so=32:pi=33:ex=31:bd=34;46:cd=34;43:su=30;41:sg=30;46:tw=30;42:ow=30;43"
+# export LS_COLORS="di=34:ln=35:so=32:pi=33:ex=31:bd=34;46:cd=34;43:su=30;41:sg=30;46:tw=30;42:ow=30;43"
+zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
 zstyle ':completion:*' menu select
 
 
@@ -41,15 +43,12 @@ if [[ -f /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh ]]; 
     source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 fi
 
-
 alias cd='z'
-alias cat='bat'
 alias ls='ls --color=auto'
-alias hx='helix'
+
 
 export PATH="$PATH:$HOME/.cargo/bin"
-
-
-
-# Added by Antigravity CLI installer
-export PATH="/home/parvez/.local/bin:$PATH"
+export PATH="$PATH:$HOME/.local/bin"
+export PATH="$PATH:$HOME/.local/lib/Android/Sdk/cmdline-tools/latest/bin"
+export PATH="$PATH:$HOME/.local/share/android-studio/bin"
+export ANDROID_HOME=$HOME/.local/lib/Android/Sdk

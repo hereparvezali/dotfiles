@@ -40,9 +40,8 @@
       "update-active-window": true,
       "format": "{icon}",
       "icon-size": 14,
-      //      "icon-theme": "Numix-Circle",
       "orientation": "horizontal",
-      "on-click-window": "sh -c 'hyprctl dispatch focuswindow address:{address}'"
+      "on-click-window": "hyprctl dispatch 'hl.dsp.focus({ window = \"address:{address}\" })'"
     }
   },
   "hyprland/window": {
