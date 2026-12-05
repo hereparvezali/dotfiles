@@ -1,0 +1,147 @@
+<!--
+  This is a very simple config file with many options missing. For a complete
+  set of options with comments, see docs/rc.xml.all
+-->
+<labwc_config>
+  <theme>
+    <name>labAdwaita-dark</name>
+    <cornerRadius>8</cornerRadius>
+    <font name="sans" size="10" />
+  </theme>
+
+  <keyboard>
+    <default />
+    <keybind key="W-Return">
+      <action name="Execute" command="footclient" />
+    </keybind>
+    <keybind key="W-Q">
+        <action name="Close" />
+    </keybind>
+    <keybind key="W-Space">
+        <action name="Execute" command="rofi -show drun" />
+    </keybind>
+    <keybind key="W-B">
+        <action name="Execute" command="google-chrome-stable" />
+    </keybind>
+    <keybind key="W-E">
+        <action name="Execute" command="dolphin" />
+    </keybind>
+    <keybind key="W-R">
+        <action name="Reconfigure" />
+    </keybind>
+    <keybind key="W-Delete">
+        <action name="Execute" command="wlogout" />
+    </keybind>
+    <keybind key="W-v">
+        <action name="Execute">
+                <command
+                ><![CDATA[ sh -c 'cliphist list | rofi -dmenu | cliphist decode | wl-copy' ]]></command>
+            </action>
+    </keybind>
+
+    <keybind key="XF86AudioRaiseVolume" allowWhenLocked="yes">
+      <action name="Execute">
+        <command
+                ><![CDATA[sh -c 'wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+ && VOL=$(wpctl get-volume @DEFAULT_AUDIO_SINK@ | awk "{print int(\$2*100)}") && notify-send -a volume -h int:value:$VOL -r 91190 "Volume" "${VOL}%" -u low']]></command>
+      </action>
+    </keybind>
+
+    <keybind key="XF86AudioLowerVolume" allowWhenLocked="yes">
+      <action name="Execute">
+        <command
+                ><![CDATA[sh -c 'wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%- && VOL=$(wpctl get-volume @DEFAULT_AUDIO_SINK@ | awk "{print int(\$2*100)}") && notify-send -a volume -h int:value:$VOL -r 91190 "Volume" "${VOL}%" -u low']]></command>
+      </action>
+    </keybind>
+
+    <keybind key="XF86AudioMute" allowWhenLocked="yes">
+      <action name="Execute">
+        <command
+                ><![CDATA[sh -c 'wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle && notify-send -a volume -r 91190 "Volume" "Mute toggled" -u low']]></command>
+      </action>
+    </keybind>
+
+    <keybind key="XF86AudioMicMute" allowWhenLocked="yes">
+      <action name="Execute">
+        <command
+                ><![CDATA[sh -c 'wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle && notify-send -a mic -r 91190 "Mic" "Mute toggled" -u low']]></command>
+      </action>
+    </keybind>
+
+    <keybind key="XF86MonBrightnessUp" allowWhenLocked="yes">
+      <action name="Execute">
+        <command
+                ><![CDATA[sh -c 'brightnessctl set -e2 -n0 5%+ && BRI=$(brightnessctl -m | cut -d, -f4 | tr -d "%") && notify-send -a brightness -h int:value:$BRI -r 91190 "Brightness" "${BRI}%" -u low']]></command>
+      </action>
+    </keybind>
+
+    <keybind key="XF86MonBrightnessDown" allowWhenLocked="yes">
+      <action name="Execute">
+        <command
+                ><![CDATA[sh -c 'brightnessctl set -e2 -n0 5%- && BRI=$(brightnessctl -m | cut -d, -f4 | tr -d "%") && notify-send -a brightness -h int:value:$BRI -r 91190 "Brightness" "${BRI}%" -u low']]></command>
+      </action>
+    </keybind>
+
+
+    <keybind key="W-1"><action name="GoToDesktop" to="1" /></keybind>
+    <keybind key="W-2"><action name="GoToDesktop" to="2" /></keybind>
+    <keybind key="W-3"><action name="GoToDesktop" to="3" /></keybind>
+    <keybind key="W-4"><action name="GoToDesktop" to="4" /></keybind>
+    <keybind key="W-S-1"><action name="SendToDesktop" to="1" /></keybind>
+    <keybind key="W-S-2"><action name="SendToDesktop" to="2" /></keybind>
+    <keybind key="W-S-3"><action name="SendToDesktop" to="3" /></keybind>
+    <keybind key="W-S-4"><action name="SendToDesktop" to="4" /></keybind>
+    <keybind key="W-S-Right"><action
+                name="SendToDesktop"
+                to="right"
+                follow="yes"
+                wrap="yes"
+            /></keybind>
+    <keybind key="W-S-Left"><action
+                name="SendToDesktop"
+                to="left"
+                follow="yes"
+                wrap="yes"
+            /></keybind>
+
+    <keybind key="W-h">
+      <action name="SnapToEdge" direction="left" combine="yes" />
+    </keybind>
+    <keybind key="W-l">
+      <action name="SnapToEdge" direction="right" combine="yes" />
+    </keybind>
+    <keybind key="W-k">
+      <action name="SnapToEdge" direction="up" combine="yes" />
+    </keybind>
+    <keybind key="W-j">
+      <action name="SnapToEdge" direction="down" combine="yes" />
+    </keybind>
+  </keyboard>
+
+  <libinput>
+    <device category="default">
+      <naturalScroll>yes</naturalScroll>
+    </device>
+  </libinput>
+
+  <mouse>
+    <default />
+    <context name="Root">
+      <mousebind button="Right" action="Press">
+        <action name="ShowMenu" menu="some-custom-menu" />
+      </mousebind>
+    </context>
+  </mouse>
+  <focus>
+    <followMouse>yes</followMouse>
+  </focus>
+  <desktops>
+    <popupTime>1000</popupTime>
+    <initial>1</initial>
+    <names>
+      <name>1</name>
+      <name>2</name>
+      <name>3</name>
+      <name>4</name>
+    </names>
+  </desktops>
+</labwc_config>

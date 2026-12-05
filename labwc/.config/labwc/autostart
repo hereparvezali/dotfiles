@@ -1,0 +1,43 @@
+# Example autostart file
+
+# When running under systemd, uncomment the systemctl line below to pull in
+# graphical-session.target via labwc-session.target. This lets systemd user
+# services declaring WantedBy=graphical-session.target (panels, portals,
+# notification daemons, etc.) start in sync with the labwc session. Enable
+# individual services with: systemctl --user enable <unit>
+#
+systemctl --user --no-block start labwc-session.target
+
+/usr/lib/oo7-daemon >/dev/null 2>&1 &
+/usr/lib/polkit-kde-authentication-agent-1 >/dev/null 2>&1 &
+
+# Configure output directives such as mode, position, scale and transform.
+# Use wlr-randr to get your output names.
+# Example ~/.config/kanshi/config below:
+#   profile {
+#     output HDMI-A-1 position 1366,0
+#     output eDP-1 position 0,0
+#   }
+kanshi >/dev/null 2>&1 &
+
+awww-daemon >/dev/null 2>&1 &
+waybar -c ~/.config/labwc/waybar/config.jsonc \
+    -s ~/.config/labwc/waybar/style.css >/dev/null 2>&1 &
+
+foot --server >/dev/null 2>&1 &
+
+
+#   ( sleep 3 ; waybar >/dev/null 2>&1 ) &
+
+dunst >/dev/null 2>&1 &
+
+swayidle -w \
+	timeout 300 'swaylock -f -c 000000' \
+	timeout 600 'wlopm --off \*' \
+	resume 'wlopm --on \*' \
+	before-sleep 'swaylock -f -c 000000' >/dev/null 2>&1 &
+
+wl-paste --type text --watch cliphist store >/dev/null 2>&1 &
+wl-paste --type image --watch cliphist store >/dev/null 2>&1 &
+nm-applet >/dev/null 2>&1 &
+udiskie --no-automount --notify --smart-tray >/dev/null 2>&1 &
