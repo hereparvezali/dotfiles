@@ -16,10 +16,19 @@
     <keybind key="W-Return">
       <action name="Execute" command="footclient" />
     </keybind>
+    <keybind key="C-Return">
+      <action name="Execute" command="footclient" />
+    </keybind>
     <keybind key="W-Q">
       <action name="Close" />
     </keybind>
+    <keybind key="C-Q">
+      <action name="Close" />
+    </keybind>
     <keybind key="W-Space">
+      <action name="Execute" command="rofi -show drun" />
+    </keybind>
+    <keybind key="A-Space">
       <action name="Execute" command="rofi -show drun" />
     </keybind>
     <keybind key="W-B">
@@ -27,6 +36,9 @@
     </keybind>
     <keybind key="W-E">
       <action name="Execute" command="dolphin" />
+    </keybind>
+    <keybind key="W-Escape">
+      <action name="Execute" command="missioncenter" />
     </keybind>
     <keybind key="W-R">
       <action name="Reconfigure" />
@@ -38,6 +50,9 @@
       <action name="Execute">
         <command><![CDATA[ sh -c 'cliphist list | rofi -dmenu | cliphist decode | wl-copy' ]]></command>
       </action>
+    </keybind>
+    <keybind key="W-T">
+      <action name="ToggleAlwaysOnTop" />
     </keybind>
     <keybind key="Print">
       <action name="Execute">
@@ -147,4 +162,7 @@
   <core>
     <gap>0</gap>
   </core>
+  <placement>
+    <policy>cursor</policy>
+  </placement>
 </labwc_config>
