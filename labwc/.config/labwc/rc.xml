@@ -13,6 +13,9 @@
   </theme>
   <keyboard>
     <default />
+    <keybind key="W-I">
+      <action name="Execute" command="noctalia msg settings-toggle" />
+    </keybind>
     <keybind key="W-Return">
       <action name="Execute" command="footclient" />
     </keybind>
@@ -26,16 +29,16 @@
       <action name="Close" />
     </keybind>
     <keybind key="W-Space">
-      <action name="Execute" command="rofi -show drun" />
+      <action name="Execute" command="noctalia msg panel-toggle launcher" />
     </keybind>
     <keybind key="A-Space">
-      <action name="Execute" command="rofi -show drun" />
+      <action name="Execute" command="noctalia msg panel-toggle launcher" />
     </keybind>
     <keybind key="W-B">
       <action name="Execute" command="google-chrome-stable" />
     </keybind>
     <keybind key="W-E">
-      <action name="Execute" command="dolphin" />
+      <action name="Execute" command="luciole" />
     </keybind>
     <keybind key="W-Escape">
       <action name="Execute" command="missioncenter" />
@@ -44,50 +47,48 @@
       <action name="Reconfigure" />
     </keybind>
     <keybind key="W-Delete">
-      <action name="Execute" command="wlogout" />
+      <action name="Execute" command="noctalia msg panel-toggle session" />
     </keybind>
-    <keybind key="W-v">
-      <action name="Execute">
-        <command><![CDATA[ sh -c 'cliphist list | rofi -dmenu | cliphist decode | wl-copy' ]]></command>
-      </action>
+    <keybind key="W-V">
+      <action name="Execute" command="noctalia msg panel-toggle clipboard" />
     </keybind>
     <keybind key="W-T">
       <action name="ToggleAlwaysOnTop" />
     </keybind>
     <keybind key="Print">
       <action name="Execute">
-        <command>sh -c 'grim -g "$(slurp)" - | swappy -f -'</command>
+        <command>noctalia msg screenshot-region</command>
       </action>
     </keybind>
     <keybind key="XF86AudioRaiseVolume" allowWhenLocked="yes">
-      <action name="Execute">
-        <command><![CDATA[sh -c 'wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+ && VOL=$(wpctl get-volume @DEFAULT_AUDIO_SINK@ | awk "{print int(\$2*100)}") && notify-send -a volume -h int:value:$VOL -r 91190 "Volume" "${VOL}%" -u low']]></command>
-      </action>
+      <action name="Execute" command="noctalia msg volume-up" />
     </keybind>
     <keybind key="XF86AudioLowerVolume" allowWhenLocked="yes">
-      <action name="Execute">
-        <command><![CDATA[sh -c 'wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%- && VOL=$(wpctl get-volume @DEFAULT_AUDIO_SINK@ | awk "{print int(\$2*100)}") && notify-send -a volume -h int:value:$VOL -r 91190 "Volume" "${VOL}%" -u low']]></command>
-      </action>
+      <action name="Execute" command="noctalia msg volume-down" />
     </keybind>
     <keybind key="XF86AudioMute" allowWhenLocked="yes">
-      <action name="Execute">
-        <command><![CDATA[sh -c 'wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle && notify-send -a volume -r 91190 "Volume" "Mute toggled" -u low']]></command>
-      </action>
+      <action name="Execute" command="noctalia msg volume-mute" />
     </keybind>
     <keybind key="XF86AudioMicMute" allowWhenLocked="yes">
-      <action name="Execute">
-        <command><![CDATA[sh -c 'wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle && notify-send -a mic -r 91190 "Mic" "Mute toggled" -u low']]></command>
-      </action>
+      <action name="Execute" command="wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle" />
     </keybind>
     <keybind key="XF86MonBrightnessUp" allowWhenLocked="yes">
-      <action name="Execute">
-        <command><![CDATA[sh -c 'brightnessctl set -e2 -n0 5%+ && BRI=$(brightnessctl -m | cut -d, -f4 | tr -d "%") && notify-send -a brightness -h int:value:$BRI -r 91190 "Brightness" "${BRI}%" -u low']]></command>
-      </action>
+      <action name="Execute" command="noctalia msg brightness-up" />
     </keybind>
     <keybind key="XF86MonBrightnessDown" allowWhenLocked="yes">
-      <action name="Execute">
-        <command><![CDATA[sh -c 'brightnessctl set -e2 -n0 5%- && BRI=$(brightnessctl -m | cut -d, -f4 | tr -d "%") && notify-send -a brightness -h int:value:$BRI -r 91190 "Brightness" "${BRI}%" -u low']]></command>
-      </action>
+      <action name="Execute" command="noctalia msg brightness-down" />
+    </keybind>
+    <keybind key="XF86AudioNext" allowWhenLocked="yes">
+      <action name="Execute" command="playerctl next" />
+    </keybind>
+    <keybind key="XF86AudioPause" allowWhenLocked="yes">
+      <action name="Execute" command="playerctl play-pause" />
+    </keybind>
+    <keybind key="XF86AudioPlay" allowWhenLocked="yes">
+      <action name="Execute" command="playerctl play-pause" />
+    </keybind>
+    <keybind key="XF86AudioPrev" allowWhenLocked="yes">
+      <action name="Execute" command="playerctl previous" />
     </keybind>
     <keybind key="W-1">
       <action name="GoToDesktop" to="1" />

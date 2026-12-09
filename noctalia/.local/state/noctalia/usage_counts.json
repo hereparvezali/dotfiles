@@ -1,0 +1,8 @@
+{
+  "Applications": {
+    "/usr/share/applications/google-chrome.desktop": 1,
+    "/usr/share/applications/gparted.desktop": 2,
+    "/usr/share/applications/nm-connection-editor.desktop": 1,
+    "/usr/share/applications/org.gnome.seahorse.Application.desktop": 1
+  }
+}
