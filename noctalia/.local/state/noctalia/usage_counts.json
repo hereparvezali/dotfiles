@@ -1,8 +1,11 @@
 {
   "Applications": {
+    "/usr/share/applications/foot-server.desktop": 1,
+    "/usr/share/applications/foot.desktop": 5,
     "/usr/share/applications/google-chrome.desktop": 1,
     "/usr/share/applications/gparted.desktop": 2,
     "/usr/share/applications/nm-connection-editor.desktop": 1,
-    "/usr/share/applications/org.gnome.seahorse.Application.desktop": 1
+    "/usr/share/applications/org.gnome.seahorse.Application.desktop": 2,
+    "/usr/share/applications/org.kde.keepsecret.desktop": 1
   }
 }

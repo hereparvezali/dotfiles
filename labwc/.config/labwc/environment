@@ -1,3 +1,5 @@
+QT_QPA_PLATFORMTHEME=qt6ct
+
 ##
 ## Example ~/.config/labwc/environment file.
 ## Uncomment lines starting with one '#' to suit your needs.
@@ -17,10 +19,8 @@
 ## For further details, see xkeyboard-config(7)
 ##
 
-# XKB_DEFAULT_LAYOUT=se
-# XKB_DEFAULT_LAYOUT=se,us(intl)
-# XKB_DEFAULT_OPTIONS=grp:alt_shift_toggle
-# XKB_DEFAULT_OPTIONS=grp:shift_caps_toggle
+XKB_DEFAULT_LAYOUT=us,bd
+XKB_DEFAULT_OPTIONS=grp:shifts_toggle
 
 ## GTK4 started to require input methods like fcitx5 or ibus to handle
 ## simple compose sequences. If you do not use input methods, uncomment
@@ -34,7 +34,7 @@
 ## `find /usr/share/icons/ -type d -name "cursors"`
 ##
 
-# XCURSOR_THEME=breeze_cursors
+XCURSOR_THEME=Adwaita
 # XCURSOR_THEME=capitaine-cursors
 # XCURSOR_SIZE=24
 
@@ -82,8 +82,4 @@
 
 # LABWC_FALLBACK_OUTPUT=NOOP-fallback
 
-
 QT_QPA_PLATFORMTHEME=qt6ct
-XCURSOR_THEME=Adwaita
-XKB_DEFAULT_LAYOUT=us,bd
-XKB_DEFAULT_OPTIONS=grp:shifts_toggle

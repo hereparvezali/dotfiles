@@ -1,12 +1,1 @@
-{
-  "workspace": {
-    "library": [
-      "/usr/share/hypr/stubs"
-    ]
-  },
-  "diagnostics": {
-    "globals": [
-      "hl"
-    ]
-  }
-}
+../../.files/hypr/.config/hypr/.luarc.json

@@ -34,6 +34,9 @@
     <keybind key="A-Space">
       <action name="Execute" command="noctalia msg panel-toggle launcher" />
     </keybind>
+    <!-- <keybind key="A-Tab"> -->
+      <!-- <action name="Execute" command="noctalia msg window-switcher" /> -->
+    <!-- </keybind> -->
     <keybind key="W-B">
       <action name="Execute" command="google-chrome-stable" />
     </keybind>
