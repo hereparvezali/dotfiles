@@ -1,5 +1,7 @@
 {
   "Applications": [
+    "/usr/share/applications/google-chrome.desktop",
+    "/usr/share/applications/dev.zed.Zed.desktop",
     "/usr/share/applications/org.wezfurlong.wezterm.desktop",
     "/usr/share/applications/dev.noctalia.Noctalia.desktop",
     "/usr/share/applications/org.kde.dolphin.desktop",
@@ -11,8 +13,7 @@
     "/usr/share/applications/org.kde.keepsecret.desktop",
     "/usr/share/applications/org.gnome.seahorse.Application.desktop",
     "/usr/share/applications/gparted.desktop",
-    "/usr/share/applications/nm-connection-editor.desktop",
-    "/usr/share/applications/google-chrome.desktop"
+    "/usr/share/applications/nm-connection-editor.desktop"
   ],
   "Emoji": [
     "emoji-🖕"

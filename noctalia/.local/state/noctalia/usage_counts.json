@@ -1,9 +1,10 @@
 {
   "Applications": {
     "/usr/share/applications/dev.noctalia.Noctalia.desktop": 2,
+    "/usr/share/applications/dev.zed.Zed.desktop": 1,
     "/usr/share/applications/foot-server.desktop": 1,
     "/usr/share/applications/foot.desktop": 5,
-    "/usr/share/applications/google-chrome.desktop": 1,
+    "/usr/share/applications/google-chrome.desktop": 2,
     "/usr/share/applications/gparted.desktop": 2,
     "/usr/share/applications/labwc_tweaks.desktop": 1,
     "/usr/share/applications/nm-connection-editor.desktop": 1,

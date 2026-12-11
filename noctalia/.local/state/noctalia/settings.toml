@@ -45,7 +45,6 @@ thickness = 30
     members = [ "volume", "brightness" ]
     opacity = 1.0
     padding = 6.0
-    radius = 0.0
 
     [[bar.default.capsule_group]]
     accordion = false
