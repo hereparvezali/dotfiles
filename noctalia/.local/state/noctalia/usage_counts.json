@@ -13,5 +13,12 @@
     "/usr/share/applications/org.telegram.desktop.desktop": 4,
     "/usr/share/applications/org.wezfurlong.wezterm.desktop": 1,
     "/usr/share/applications/vlc.desktop": 1
+  },
+  "Emoji": {
+    "emoji-🖕": 1
+  },
+  "Wallpaper": {
+    "/home/parvez/.local/share/wallpapers/dragon.jpg": 1,
+    "/home/parvez/.local/share/wallpapers/red_dark_100.jpeg": 1
   }
 }

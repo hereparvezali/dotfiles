@@ -6,11 +6,12 @@ capsule_thickness = 0.9999999813735485
 center = [ "group:g1" ]
 end = [ "group:g2", "tray", "group:g3", "group:g4", "group:g5", "notifications", "control-center" ]
 font_family = "JetBrainsMono Nerd Font"
-font_weight = 400
+margin_edge = 1
 margin_ends = 0
+margin_opposite_edge = 1
 radius = 0
 start = [ "launcher", "workspaces", "taskbar", "media", "privacy" ]
-thickness = 32
+thickness = 30
 
     [[bar.default.capsule_group]]
     accordion = false
@@ -22,7 +23,6 @@ thickness = 32
     members = [ "network_rx", "ram", "cpu" ]
     opacity = 1.0
     padding = 6.0
-    radius = 0.0
 
     [[bar.default.capsule_group]]
     accordion = false
@@ -34,7 +34,6 @@ thickness = 32
     members = [ "network", "bluetooth" ]
     opacity = 1.0
     padding = 6.0
-    radius = 0.0
 
     [[bar.default.capsule_group]]
     accordion = false
@@ -58,7 +57,6 @@ thickness = 32
     members = [ "power_profile", "caffeine", "battery" ]
     opacity = 1.0
     padding = 6.0
-    radius = 0.0
 
     [[bar.default.capsule_group]]
     accordion = false
@@ -70,7 +68,9 @@ thickness = 32
     members = [ "clock", "weather" ]
     opacity = 1.0
     padding = 6.0
-    radius = 0.0
+
+[brightness]
+enable_ddcutil = true
 
 [location]
 auto_locate = true
@@ -126,7 +126,6 @@ polkit_agent = true
 
     [shell.animation]
     enabled = false
-    speed = 4.0
 
     [shell.panel]
     launcher_position = "top_center"
@@ -138,20 +137,19 @@ polkit_agent = true
 builtin = "Ayu"
 community_palette = "Tomorrow"
 mode = "dark"
-source = "community"
 wallpaper_scheme = "m3-content"
 
 [wallpaper]
 directory = "/home/parvez/.local/share/wallpapers"
 
     [wallpaper.default]
-    path = "/home/parvez/.local/share/wallpapers/sunset_couple_dark.jpg"
+    path = "/home/parvez/.local/share/wallpapers/red_dark_100.jpeg"
 
     [wallpaper.last]
-    path = "/home/parvez/.local/share/wallpapers/sunset_couple_dark.jpg"
+    path = "/home/parvez/.local/share/wallpapers/red_dark_100.jpeg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/parvez/.local/share/wallpapers/sunset_couple_dark.jpg"
+    path = "/home/parvez/.local/share/wallpapers/red_dark_100.jpeg"
 
 [widget.media]
 hide_when_no_media = true

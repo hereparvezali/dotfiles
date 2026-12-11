@@ -13,5 +13,12 @@
     "/usr/share/applications/gparted.desktop",
     "/usr/share/applications/nm-connection-editor.desktop",
     "/usr/share/applications/google-chrome.desktop"
+  ],
+  "Emoji": [
+    "emoji-🖕"
+  ],
+  "Wallpaper": [
+    "/home/parvez/.local/share/wallpapers/red_dark_100.jpeg",
+    "/home/parvez/.local/share/wallpapers/dragon.jpg"
   ]
 }
