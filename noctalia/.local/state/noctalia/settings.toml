@@ -1,10 +1,8 @@
 config_version = 20
 
 [bar.default]
-border = "tertiary_container"
-border_width = 1.0
 capsule = true
-capsule_radius = 0
+capsule_thickness = 0.9999999813735485
 center = [ "group:g1" ]
 end = [ "group:g2", "tray", "group:g3", "group:g4", "group:g5", "notifications", "control-center" ]
 font_family = "JetBrainsMono Nerd Font"
@@ -12,6 +10,7 @@ font_weight = 400
 margin_ends = 0
 radius = 0
 start = [ "launcher", "workspaces", "taskbar", "media", "privacy" ]
+thickness = 32
 
     [[bar.default.capsule_group]]
     accordion = false
@@ -118,10 +117,9 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         show_weather = true
 
 [plugins]
-enabled = [ "noctalia/wallhaven" ]
+enabled = []
 
 [shell]
-clipboard_history_max_entries = 1000
 external_ip_enabled = true
 font_family = "Noto Sans"
 polkit_agent = true
@@ -133,6 +131,9 @@ polkit_agent = true
     [shell.panel]
     launcher_position = "top_center"
 
+    [shell.window_switcher]
+    style = "compact"
+
 [theme]
 builtin = "Ayu"
 community_palette = "Tomorrow"
@@ -140,14 +141,17 @@ mode = "dark"
 source = "community"
 wallpaper_scheme = "m3-content"
 
-[wallpaper.default]
-path = "/home/parvez/.local/share/wallpapers/castle.jpg"
+[wallpaper]
+directory = "/home/parvez/.local/share/wallpapers"
 
-[wallpaper.last]
-path = "/home/parvez/.local/share/wallpapers/castle.jpg"
+    [wallpaper.default]
+    path = "/home/parvez/.local/share/wallpapers/sunset_couple_dark.jpg"
 
-[wallpaper.monitors.eDP-1]
-path = "/home/parvez/.local/share/wallpapers/castle.jpg"
+    [wallpaper.last]
+    path = "/home/parvez/.local/share/wallpapers/sunset_couple_dark.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/parvez/.local/share/wallpapers/sunset_couple_dark.jpg"
 
 [widget.media]
 hide_when_no_media = true

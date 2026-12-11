@@ -1,5 +1,11 @@
 {
   "Applications": [
+    "/usr/share/applications/org.wezfurlong.wezterm.desktop",
+    "/usr/share/applications/dev.noctalia.Noctalia.desktop",
+    "/usr/share/applications/org.kde.dolphin.desktop",
+    "/usr/share/applications/vlc.desktop",
+    "/usr/share/applications/labwc_tweaks.desktop",
+    "/usr/share/applications/org.telegram.desktop.desktop",
     "/usr/share/applications/foot-server.desktop",
     "/usr/share/applications/foot.desktop",
     "/usr/share/applications/org.kde.keepsecret.desktop",

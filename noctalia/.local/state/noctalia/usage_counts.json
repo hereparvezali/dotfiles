@@ -1,11 +1,17 @@
 {
   "Applications": {
+    "/usr/share/applications/dev.noctalia.Noctalia.desktop": 2,
     "/usr/share/applications/foot-server.desktop": 1,
     "/usr/share/applications/foot.desktop": 5,
     "/usr/share/applications/google-chrome.desktop": 1,
     "/usr/share/applications/gparted.desktop": 2,
+    "/usr/share/applications/labwc_tweaks.desktop": 1,
     "/usr/share/applications/nm-connection-editor.desktop": 1,
     "/usr/share/applications/org.gnome.seahorse.Application.desktop": 2,
-    "/usr/share/applications/org.kde.keepsecret.desktop": 1
+    "/usr/share/applications/org.kde.dolphin.desktop": 2,
+    "/usr/share/applications/org.kde.keepsecret.desktop": 1,
+    "/usr/share/applications/org.telegram.desktop.desktop": 4,
+    "/usr/share/applications/org.wezfurlong.wezterm.desktop": 1,
+    "/usr/share/applications/vlc.desktop": 1
   }
 }
