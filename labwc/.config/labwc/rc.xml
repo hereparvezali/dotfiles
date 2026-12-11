@@ -105,6 +105,12 @@
     <keybind key="W-4">
       <action name="GoToDesktop" to="4" />
     </keybind>
+    <keybind key="W-C-Right">
+      <action name="GoToDesktop" to="right" wrap="yes" />
+    </keybind>
+    <keybind key="W-C-Left">
+      <action name="GoToDesktop" to="left" wrap="yes" />
+    </keybind>
     <keybind key="A-1">
       <action name="SendToDesktop" to="1" />
     </keybind>
