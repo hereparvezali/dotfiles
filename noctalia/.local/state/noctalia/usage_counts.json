@@ -6,7 +6,7 @@
     "/usr/share/applications/foot.desktop": 5,
     "/usr/share/applications/google-chrome.desktop": 2,
     "/usr/share/applications/gparted.desktop": 2,
-    "/usr/share/applications/labwc_tweaks.desktop": 1,
+    "/usr/share/applications/labwc_tweaks.desktop": 2,
     "/usr/share/applications/nm-connection-editor.desktop": 1,
     "/usr/share/applications/org.gnome.seahorse.Application.desktop": 2,
     "/usr/share/applications/org.kde.dolphin.desktop": 2,
@@ -17,6 +17,11 @@
   },
   "Emoji": {
     "emoji-🖕": 1
+  },
+  "Panels": {
+    "cc-tab:network": 1,
+    "clipboard": 1,
+    "tray-drawer": 1
   },
   "Wallpaper": {
     "/home/parvez/.local/share/wallpapers/dragon.jpg": 1,
