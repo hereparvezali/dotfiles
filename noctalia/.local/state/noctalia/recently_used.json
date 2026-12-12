@@ -1,5 +1,6 @@
 {
   "Applications": [
+    "/usr/share/applications/nwg-look.desktop",
     "/usr/share/applications/labwc_tweaks.desktop",
     "/usr/share/applications/google-chrome.desktop",
     "/usr/share/applications/dev.zed.Zed.desktop",
@@ -25,6 +26,8 @@
   ],
   "Wallpaper": [
     "/home/parvez/.local/share/wallpapers/red_dark_100.jpeg",
+    "/home/parvez/.local/share/wallpapers/chinese_shop.jpg",
+    "/home/parvez/.local/share/wallpapers/gta6.avif",
     "/home/parvez/.local/share/wallpapers/dragon.jpg"
   ]
 }

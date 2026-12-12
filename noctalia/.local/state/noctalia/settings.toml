@@ -1,24 +1,28 @@
 config_version = 20
 
 [bar.default]
+background_opacity = 0.0
 capsule = true
+capsule_border = "primary"
+capsule_fill = "primary_container"
+capsule_radius = 4
 capsule_thickness = 0.9999999813735485
 center = [ "group:g1" ]
 end = [ "group:g2", "tray", "group:g3", "group:g4", "group:g5", "notifications", "control-center" ]
 font_family = "JetBrainsMono Nerd Font"
-margin_edge = 1
 margin_ends = 0
-margin_opposite_edge = 1
 radius = 0
+shadow = false
 start = [ "launcher", "workspaces", "taskbar", "media", "privacy" ]
-thickness = 30
+thickness = 24
 
     [[bar.default.capsule_group]]
     accordion = false
     accordion_direction = "end"
+    border = "primary"
     border_width = 1.0
     enabled = true
-    fill = "surface_container"
+    fill = "primary_container"
     id = "g2"
     members = [ "network_rx", "ram", "cpu" ]
     opacity = 1.0
@@ -27,9 +31,10 @@ thickness = 30
     [[bar.default.capsule_group]]
     accordion = false
     accordion_direction = "end"
+    border = "primary"
     border_width = 1.0
     enabled = true
-    fill = "surface_container"
+    fill = "primary_container"
     id = "g3"
     members = [ "network", "bluetooth" ]
     opacity = 1.0
@@ -38,31 +43,35 @@ thickness = 30
     [[bar.default.capsule_group]]
     accordion = false
     accordion_direction = "end"
+    border = "primary"
     border_width = 1.0
     enabled = true
-    fill = "surface_container"
+    fill = "primary_container"
     id = "g4"
     members = [ "volume", "brightness" ]
     opacity = 1.0
     padding = 6.0
 
     [[bar.default.capsule_group]]
-    accordion = false
+    accordion = true
     accordion_direction = "end"
+    border = "primary"
     border_width = 1.0
     enabled = true
-    fill = "surface_container"
+    fill = "primary_container"
     id = "g5"
-    members = [ "power_profile", "caffeine", "battery" ]
+    members = [ "battery", "power_profile", "caffeine" ]
     opacity = 1.0
     padding = 6.0
 
     [[bar.default.capsule_group]]
-    accordion = false
+    accordion = true
     accordion_direction = "end"
+    accordion_duration = 200
+    border = "primary"
     border_width = 1.0
     enabled = true
-    fill = "surface_container"
+    fill = "primary_container"
     id = "g1"
     members = [ "clock", "weather" ]
     opacity = 1.0
@@ -133,8 +142,7 @@ polkit_agent = true
     style = "compact"
 
 [theme]
-builtin = "Ayu"
-community_palette = "Tomorrow"
+community_palette = "Chocolatada"
 mode = "dark"
 wallpaper_scheme = "m3-content"
 

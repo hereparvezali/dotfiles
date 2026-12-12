@@ -1,6 +1,10 @@
 [bar.default]
+background_opacity = 0.0
 capsule = true
-capsule_thickness = 1.0
+capsule_border = "primary"
+capsule_fill = "primary_container"
+capsule_radius = 4
+capsule_thickness = 1
 center = ["group:g1"]
 end = [
     "group:g2",
@@ -12,19 +16,19 @@ end = [
     "control-center",
 ]
 font_family = "JetBrainsMono Nerd Font"
-margin_edge = 0
 margin_ends = 0
-margin_opposite_edge = 0
 radius = 0
+shadow = false
 start = ["launcher", "workspaces", "taskbar", "media", "privacy"]
-thickness = 32
+thickness = 24
 
 [[bar.default.capsule_group]]
 accordion = false
 accordion_direction = "end"
+border = "primary"
 border_width = 1.0
 enabled = true
-fill = "surface_container"
+fill = "primary_container"
 id = "g2"
 members = ["network_rx", "ram", "cpu"]
 opacity = 1.0
@@ -33,9 +37,10 @@ padding = 6.0
 [[bar.default.capsule_group]]
 accordion = false
 accordion_direction = "end"
+border = "primary"
 border_width = 1.0
 enabled = true
-fill = "surface_container"
+fill = "primary_container"
 id = "g3"
 members = ["network", "bluetooth"]
 opacity = 1.0
@@ -44,31 +49,35 @@ padding = 6.0
 [[bar.default.capsule_group]]
 accordion = false
 accordion_direction = "end"
+border = "primary"
 border_width = 1.0
 enabled = true
-fill = "surface_container"
+fill = "primary_container"
 id = "g4"
 members = ["volume", "brightness"]
 opacity = 1.0
 padding = 6.0
 
 [[bar.default.capsule_group]]
-accordion = false
-accordion_direction = "end"
+accordion = true
+accordion_direction = "start"
+border = "primary"
 border_width = 1.0
 enabled = true
-fill = "surface_container"
+fill = "primary_container"
 id = "g5"
 members = ["power_profile", "caffeine", "battery"]
 opacity = 1.0
 padding = 6.0
 
 [[bar.default.capsule_group]]
-accordion = false
+accordion = true
 accordion_direction = "end"
+accordion_duration = 200
+border = "primary"
 border_width = 1.0
 enabled = true
-fill = "surface_container"
+fill = "primary_container"
 id = "g1"
 members = ["clock", "weather"]
 opacity = 1.0
@@ -82,10 +91,6 @@ auto_locate = true
 
 [lockscreen]
 blurred_desktop = true
-
-
-[plugins]
-enabled = []
 
 [shell]
 external_ip_enabled = true
@@ -103,12 +108,12 @@ style = "compact"
 
 [theme]
 builtin = "Ayu"
-community_palette = "Tomorrow"
+community_palette = "tommorrow"
 mode = "dark"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "m1-content"
 
 [wallpaper]
-directory = "~/.local/share/wallpapers"
+directory = "/home/parvez/.local/share/wallpapers"
 
 [widget.media]
 hide_when_no_media = true
