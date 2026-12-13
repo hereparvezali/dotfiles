@@ -422,8 +422,17 @@ default_pinned = true
 
 # Scroll more slowly on the touchpad in one application.
 [[window_rule]]
-match.app_id = "^(chromium | Chrome | chrome)$"
-touchpad_scroll_factor = 0.1
+match.app_id = "^google-chrome$"
+match.layout = "scrolling"
+default_maximize = true
+touchpad_scroll_factor = 0.5
+
+[[window_rule]]
+match.app_id = ".*speedcrunch.*"
+default_floating = true
+default_focused = true
+default_floating_size = {width = 0.2, height = 0.5}
+default_position = { anchor = "bottom_right", x = 4, y = 4 }
 
 # Show title bars only when the window's workspace uses the stacking layout.
 # Keep [appearance.title_bar] mode = "off" for other layouts.

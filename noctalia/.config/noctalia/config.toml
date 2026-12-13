@@ -51,7 +51,7 @@ opacity = 1.0
 padding = 6.0
 
 [[bar.default.capsule_group]]
-accordion = true
+accordion = false
 accordion_direction = "end"
 border_width = 1.0
 enabled = true
@@ -96,10 +96,8 @@ style = "compact"
 
 [theme]
 builtin = "Ayu"
-community_palette = "ADW-green"
 mode = "dark"
-source = "community"
-wallpaper_scheme = "m3-content"
+source = "builtin"
 
 [wallpaper]
 directory = "/home/parvez/.local/share/wallpapers"
