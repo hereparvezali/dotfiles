@@ -1,8 +1,6 @@
 [bar.default]
 background_opacity = 0.0
 capsule = true
-capsule_border = "primary"
-capsule_fill = "primary_container"
 capsule_radius = 4
 capsule_thickness = 1
 center = ["group:g1"]
@@ -25,10 +23,8 @@ thickness = 24
 [[bar.default.capsule_group]]
 accordion = false
 accordion_direction = "end"
-border = "primary"
 border_width = 1.0
 enabled = true
-fill = "primary_container"
 id = "g2"
 members = ["network_rx", "ram", "cpu"]
 opacity = 1.0
@@ -37,10 +33,8 @@ padding = 6.0
 [[bar.default.capsule_group]]
 accordion = false
 accordion_direction = "end"
-border = "primary"
 border_width = 1.0
 enabled = true
-fill = "primary_container"
 id = "g3"
 members = ["network", "bluetooth"]
 opacity = 1.0
@@ -49,10 +43,8 @@ padding = 6.0
 [[bar.default.capsule_group]]
 accordion = false
 accordion_direction = "end"
-border = "primary"
 border_width = 1.0
 enabled = true
-fill = "primary_container"
 id = "g4"
 members = ["volume", "brightness"]
 opacity = 1.0
@@ -60,11 +52,9 @@ padding = 6.0
 
 [[bar.default.capsule_group]]
 accordion = true
-accordion_direction = "start"
-border = "primary"
+accordion_direction = "end"
 border_width = 1.0
 enabled = true
-fill = "primary_container"
 id = "g5"
 members = ["power_profile", "caffeine", "battery"]
 opacity = 1.0
@@ -74,10 +64,8 @@ padding = 6.0
 accordion = true
 accordion_direction = "end"
 accordion_duration = 200
-border = "primary"
 border_width = 1.0
 enabled = true
-fill = "primary_container"
 id = "g1"
 members = ["clock", "weather"]
 opacity = 1.0
@@ -108,9 +96,10 @@ style = "compact"
 
 [theme]
 builtin = "Ayu"
-community_palette = "tommorrow"
+community_palette = "ADW-green"
 mode = "dark"
-wallpaper_scheme = "m1-content"
+source = "community"
+wallpaper_scheme = "m3-content"
 
 [wallpaper]
 directory = "/home/parvez/.local/share/wallpapers"
