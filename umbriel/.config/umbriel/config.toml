@@ -420,8 +420,7 @@ default_pinned = true
 
 # Scroll more slowly on the touchpad in one application.
 [[window_rule]]
-match.app_id = "^google-chrome$"
-match.layout = "scrolling"
+match.app_id = "google-chrome"
 default_maximize = true
 touchpad_scroll_factor = 0.5
 
