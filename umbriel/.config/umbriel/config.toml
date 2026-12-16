@@ -9,6 +9,7 @@ files = []
 autostart = [
   "noctalia",
   "foot --server",
+  "/home/parvez/ppd-rs/target/release/ppd-rs",
   "/usr/lib/oo7-daemon"
 ]
 xwayland = true
@@ -421,6 +422,7 @@ default_pinned = true
 # Scroll more slowly on the touchpad in one application.
 [[window_rule]]
 match.app_id = "google-chrome"
+match.layout = "scrolling"
 default_maximize = true
 touchpad_scroll_factor = 0.5
 
@@ -542,6 +544,9 @@ all_outputs = true
 enabled = true
 delay_ms = 500
 action = "overview-open"
+
+[animation]
+enabled = true
 
 # Window-rule opacity and blur fade on focus changes by default. Disable this
 # independently of border fades, or choose its own duration and curve.
