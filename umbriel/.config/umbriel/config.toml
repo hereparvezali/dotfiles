@@ -9,7 +9,6 @@ files = []
 autostart = [
   "noctalia",
   "foot --server",
-  "/home/parvez/ppd-rs/target/release/ppd-rs",
   "/usr/lib/oo7-daemon"
 ]
 xwayland = true
