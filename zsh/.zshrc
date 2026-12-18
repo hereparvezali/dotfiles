@@ -44,11 +44,13 @@ if [[ -f /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh ]]; 
 fi
 
 alias cd='z'
-alias ls='ls --color=auto'
+# alias ls='ls --color=auto'
+alias ls=eza
 
 
 export PATH="$PATH:$HOME/.cargo/bin"
 export PATH="$PATH:$HOME/.local/bin"
 export PATH="$PATH:$HOME/.local/lib/Android/Sdk/cmdline-tools/latest/bin"
+export PATH="$PATH:$HOME/.local/lib/Android/Sdk/platform-tools"
 export PATH="$PATH:$HOME/.local/share/android-studio/bin"
 export ANDROID_HOME=$HOME/.local/lib/Android/Sdk

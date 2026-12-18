@@ -1,1 +1,12 @@
-../../.files/hypr/.config/hypr/.luarc.json
+{
+  "workspace": {
+    "library": [
+      "/usr/share/hypr/stubs"
+    ]
+  },
+  "diagnostics": {
+    "globals": [
+      "hl"
+    ]
+  }
+}
