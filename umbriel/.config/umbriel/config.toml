@@ -220,6 +220,9 @@ down = "overview_spread"
 "Alt+Tab" = "spawn noctalia msg window-switcher"
 "Mod+I" = "spawn noctalia msg settings-toggle"
 "Print" = { action="spawn noctalia msg screenshot-region" }
+"Ctrl+Print" = {action="spawn noctalia msg screenshot-fullscreen"}
+"Alt+Print" = {action="spawn noctalia msg screenshot-window"}
+
 
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
 "XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
