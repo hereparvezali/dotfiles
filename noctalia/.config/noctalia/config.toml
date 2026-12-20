@@ -132,3 +132,6 @@ hide_inactive = true
 
 [widget.taskbar]
 item_spacing = 8
+
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+layout = "compact"
