@@ -136,5 +136,10 @@ item_spacing = 8
 [lockscreen_widgets]
 enabled = true
 
+[lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+type = "login_box"
+enabled = true
+output = "eDP-1"
+
 [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
 layout = "compact"
