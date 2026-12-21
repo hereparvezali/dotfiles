@@ -143,3 +143,11 @@ output = "eDP-1"
 
 [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
 layout = "compact"
+
+[lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+type = "login_box"
+enabled = true
+output = "DP-1"
+
+[lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+layout = "compact"
