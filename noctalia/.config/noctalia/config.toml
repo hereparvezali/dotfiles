@@ -107,6 +107,7 @@ blurred_desktop = true
 external_ip_enabled = true
 font_family = "Noto Sans"
 polkit_agent = true
+umbriel_audio_provider_enabled = true
 
 [shell.animation]
 enabled = false
