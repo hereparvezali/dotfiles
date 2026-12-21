@@ -44,8 +44,7 @@ if [[ -f /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh ]]; 
 fi
 
 alias cd='z'
-# alias ls='ls --color=auto'
-alias ls=eza
+alias ls='ls --color=auto'
 
 
 export PATH="$PATH:$HOME/.cargo/bin"

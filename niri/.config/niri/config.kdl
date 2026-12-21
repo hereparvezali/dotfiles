@@ -261,8 +261,7 @@ layout {
 // See the binds section below for more spawn examples.
 
 // This line starts waybar, a commonly used bar for Wayland compositors.
-spawn-at-startup "dms" "run"
-// spawn-at-startup "noctalia"
+spawn-at-startup "noctalia"
 spawn-at-startup "/usr/lib/oo7-daemon"
 spawn-at-startup "foot" "--server"
 
@@ -601,8 +600,8 @@ binds {
     // Mod+Shift+Space { switch-layout "prev"; }
 
     Print { spawn-sh "noctalia msg screenshot-region"; }
-    Ctrl+Print { screenshot-screen; }
-    Alt+Print { screenshot-window; }
+    Ctrl+Print { spawn-sh "noctalia msg screenshot-fullscreen"; }
+    Alt+Print { spawn-sh "noctalia msg screenshot-window"; }
 
     // Applications such as remote-desktop clients and software KVM switches may
     // request that niri stops processing the keyboard shortcuts defined here
