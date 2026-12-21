@@ -140,6 +140,10 @@ enabled = true
 type = "login_box"
 enabled = true
 output = "eDP-1"
+cx = 960
+cy = 1000
+placement_height = 1080
+placement_width = 1920
 
 [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
 layout = "compact"
@@ -148,6 +152,10 @@ layout = "compact"
 type = "login_box"
 enabled = true
 output = "DP-1"
+cx = 800
+cy = 850
+placement_height = 900
+placement_width = 1600
 
 [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
 layout = "compact"
