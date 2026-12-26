@@ -146,9 +146,7 @@ cx = 960
 cy = 1000
 placement_height = 1080
 placement_width = 1920
-
-[lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
-layout = "compact"
+settings.layout = "compact"
 
 [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
 type = "login_box"
@@ -158,6 +156,11 @@ cx = 800
 cy = 850
 placement_height = 900
 placement_width = 1600
+settings.layout = "compact"
 
-[lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
-layout = "compact"
+
+[lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+type = "login_box"
+enabled = true
+output = "HDMI-A-1"
+settings.layout = "compact"
