@@ -1,5 +1,5 @@
 [bar.default]
-background_opacity = 0.0
+background_opacity = 0.5
 capsule = true
 capsule_radius = 4
 capsule_thickness = 1
@@ -124,7 +124,7 @@ mode = "dark"
 source = "builtin"
 
 [wallpaper]
-directory = "/home/parvez/.local/share/wallpapers"
+directory = "~/.local/share/wallpapers"
 
 [widget.media]
 hide_when_no_media = true
@@ -133,7 +133,7 @@ hide_when_no_media = true
 hide_inactive = true
 
 [widget.taskbar]
-item_spacing = 8
+item_spacing = 16
 
 [lockscreen_widgets]
 enabled = true
