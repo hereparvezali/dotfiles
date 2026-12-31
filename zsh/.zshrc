@@ -53,3 +53,4 @@ export PATH="$PATH:$HOME/.local/lib/Android/Sdk/cmdline-tools/latest/bin"
 export PATH="$PATH:$HOME/.local/lib/Android/Sdk/platform-tools"
 export PATH="$PATH:$HOME/.local/share/android-studio/bin"
 export ANDROID_HOME=$HOME/.local/lib/Android/Sdk
+export JAVA_HOME=$HOME/.local/share/android-studio/jbr
